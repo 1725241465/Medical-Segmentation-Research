@@ -1,5 +1,5 @@
 {
-  "events": 84,
+  "events": 85,
   "format": 1,
   "masked_home": {
     "阶段/00_项目初始化/00_交接提示词_正式_V1.1.md": "d79acebf1f1f0c6ed26e244153b306b5db1d2f09726a6dba797de7ade486213d",
@@ -8,21 +8,22 @@
     "阶段/阶段管理/科研阶段划分方案_V1.0.md": "89fa142d90d2323a6234567dec648d8264e6a47d8dc0aa1a926d143613d6fd5f",
     "阶段/阶段管理/科研阶段划分方案_V1.1.md": "de23e0fc37a840dc71992475798118fa72fe4554ceb347dc29072f98b62555c3"
   },
-  "progress": "P0084",
+  "progress": "P0085",
   "project": "医疗图像分割",
-  "recorded_at": "2026-12-13T23:34:33-08:00",
-  "release": "37b23820ffb202772227a174e385714f0dc46bd0c76e6d2f8fb2d8e55c2b2f70",
+  "recorded_at": "2026-12-14T00:18:49-08:00",
+  "release": "b704fe86a0c7445829ccb5c3b467f1aa9176df1b849eea0df4e3172f17e78e2f",
   "sha256": {
-    ".research/STATE.md": "092f5c36be69b60972c186050e78e9314afb0f80d0bad44ad2bf1274ff19f0d5",
-    ".research/入口核验_V1.6.sha256": "37b23820ffb202772227a174e385714f0dc46bd0c76e6d2f8fb2d8e55c2b2f70",
-    ".research/当前核验清单_V1.6.sha256": "4884474fdea499de8154bbda180b9994d22440b86a00554ccde1348f92c9d7fb",
-    "README.md": "8d28697373c1f7614c1e86023a120f4108b3caae7567ae0611748a55eb5d2d11",
-    "研究工作台/数据/workspace.json": "ee12044c448104388564fcba0f514d03f6afd0e9b41e9b0c75b425a444f28b17",
-    "研究工作台/进展.json": "860239ff6e44b4176a72a6c482452ebb1306c661555dcc510d0d67172656b7ef",
+    ".research/STATE.md": "0332fa6de53dff1eddb4cec3d453899999b1da3413d9ba742f47c9a15ebba972",
+    ".research/入口核验_V1.7.sha256": "b704fe86a0c7445829ccb5c3b467f1aa9176df1b849eea0df4e3172f17e78e2f",
+    ".research/当前核验清单_V1.7.sha256": "dd659fa648a726957a80df725c7d41342e25a2265f77f4ad16123977b04ebfb7",
+    "README.md": "da8acd7b1d67c0d62317d1da2757f63dece8eadead0e6400034cfb580cc228e6",
+    "研究工作台/数据/workspace.json": "71a45bf7ba3ba05500e70dff852328eba669c66e6fb92f20f40741d2b60c73cf",
+    "研究工作台/进展.json": "c9c14c2673418c92bb925858a4877748e2d5cacae9e59d4a0e1e62b5bc814fe7",
     "科研规矩_V1.0.md": "01a5c7bda2786364180f15e0feda8f9001c09126b6f782d47a7589b290d501f3",
     "科研规矩_V1.1.md": "c6f5011078ab02509eb4f849cf8457fe58f6b58d824703dd7d8856544aae2a60",
     "科研规矩_V1.2.md": "32def3a22ab89f295092287c7a62194e76fa3713a07492cb4accc707c115122a",
-    "科研进度总表.xlsx": "ef1281bf86197baa2625f24f1cd7969b6379ca643274390b0684f353a427989d",
+    "科研规矩_V1.3.md": "9c481bab23466d70c591dbd51a619c35d462f53e0286d97b28d835db19ddbed3",
+    "科研进度总表.xlsx": "342cec2c8e9db420d9bab65c3e74f45853323bc94c560d0f747d6677cc81f816",
     "阶段/00_项目初始化/00_交接提示词_正式_V1.1.md": "4ce9f205267bfa2bf3ea4fb26341be486e0abd4e57440b8739f3727fcc6f07b7",
     "阶段/00_项目初始化/00_用户终审_初始化与清零_V1.1.md": "0184bfdb9f8dddf4a8ee204471204920c7739f055cf39164213f78ef806f6935",
     "阶段/01_医学分割任务与数据集考察/01_交接提示词_阶段待审_V1.0.md": "8ef395260c91cbaf64cf05b2689aa019ab3b683a7584bc80b1de2e33de6998a6",
@@ -42,13 +43,14 @@
     "阶段/03_科学问题形成与原创性挑战/补证C/03_C_交接提示词_V1.0.md": "386b3ebcdf5c213b06394448fa87b8653a47375cde3f8f5d476c739ede7cf81c",
     "阶段/03_科学问题形成与原创性挑战/补证C/03_C_待审文件_V1.0.sha256": "489441911ab1828abad702f38d8737e731bf9e22a850a21204905712552dde9b",
     "阶段/03_科学问题形成与原创性挑战/补证C/03_C_用户决定与任务_V1.0.md": "79099573a266c3f0ca5506a12aa094ebd55f92101a392320707815858bf922d8",
-    "阶段/阶段管理/交接提示词_正式_V1.6.md": "c767e3a84547c81d0ae0a9fc2d3741120e7412163c43a0fd1c361d21f519c1dc",
+    "阶段/阶段管理/交接提示词_正式_V1.7.md": "bb8059f3b91480ae8cd20eef4cb24d3935083af9e3e9f5747ed4de478ef39908",
+    "阶段/阶段管理/用户指令_GitHub进度留档_V1.7.md": "638b1b79e0d3dbf9618b7d7f764179014f6e55ba5a20fd91d2b06bd6734186aa",
     "阶段/阶段管理/用户指令_研迹与清单_V1.3.md": "ce8e42df8ded0d6101711e03dc64e743931330513f52083e6e69e258a8d65c68",
     "阶段/阶段管理/用户指令_科研进度同步_V1.5.md": "e30074a7b850cf943c83da949b3b3ba8b1173bb3617c807557dc8b3d335cdefe",
     "阶段/阶段管理/用户终审_科研阶段划分_V1.0.md": "4f8bfc7b7e43e1216cb3d6693826dfd042cdc1aef68bf7a0b63d2d5c033b3003",
     "阶段/阶段管理/科研阶段划分方案_V1.0.md": "32bd2d501dfda3627d53da36b02604cfd6a5a3fe84bf564ba3d2caf51629db9c",
     "阶段/阶段管理/科研阶段划分方案_V1.1.md": "54d082efe97b401e2b4964bbad390be1923f3e5913044ac03775b73d78fbbc5d",
-    "阶段/阶段管理/管理变更记录_V1.6.md": "93b7e67c991bea8985000dd3204d37bbba68fbcf933f369a4be80214c9c39ae6"
+    "阶段/阶段管理/管理变更记录_V1.7.md": "bb94d05950cc7a2902169219144cf89d04dba82522346e2c0d439d000d245065"
   },
-  "version": "V1.6"
+  "version": "V1.7"
 }
