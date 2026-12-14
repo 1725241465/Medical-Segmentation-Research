@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "revision": 99,
+  "revision": 100,
   "management_version": "V1.7",
   "administrative_decision": "A",
   "initialization_approved": true,
@@ -1396,6 +1396,16 @@
       "detail": "只将训练重放与测试分组明文区分。H3 V1.2 交医学原审限项核对，保留原审与此前版本。",
       "version": "V1.7",
       "sha256": "85fc0e2aaadcd81cb1bf427a1a1e0ff7a69c1c173f1c858fbe279da4c7dbc592"
+    },
+    {
+      "id": "P0134",
+      "date": "2026-12-14T02:45:57-08:00",
+      "stage": "03",
+      "event": "登记 H3 时点限定的医学复审",
+      "source": "阶段/03_科学问题形成与原创性挑战/补证H/03_HM_限项复审_V1.2.md",
+      "detail": "医学原审逐行核对 H3 V1.2。FAPR 训练、推理、测试时点区分与原文相符，其他主张未动。",
+      "version": "V1.7",
+      "sha256": "658b8ad7a9c386fa51292196d323508c8a1de3e6c974c9776dabdd04c42c4ebe"
     }
   ],
   "bindings": [],
@@ -1531,14 +1541,14 @@
     ]
   },
   "sync": {
-    "id": "P0133",
-    "updated_at": "2026-12-14T02:43:11-08:00",
+    "id": "P0134",
+    "updated_at": "2026-12-14T02:45:57-08:00",
     "rule": "科研规矩_V1.3.md",
     "rule_sha256": "9c481bab23466d70c591dbd51a619c35d462f53e0286d97b28d835db19ddbed3",
-    "reminder": "仅核 H3 新限定，汇总原件待终审",
+    "reminder": "汇总独立复核、证据缺口和终审材料",
     "limits": "04 未授权。实验、数据操作、服务器及投稿均未授权。",
-    "review": "原异议已解决，时点说明待核",
-    "risk": "个体保全及过平滑成因均待证",
+    "review": "修订范围复审完成，医学增益未验证",
+    "risk": "末层误连与额外修复尚无联合表",
     "github": {
       "repository": "1725241465/Medical-Segmentation-Research",
       "repository_id": 1496002388,
@@ -2575,6 +2585,12 @@
       "阶段/03_科学问题形成与原创性挑战/补证H/03_H3_保住旧结果后还能增加什么_V1.2.md",
       "V1.2",
       "明确回退与训练重放"
+    ],
+    [
+      "03 HM 时点复审",
+      "阶段/03_科学问题形成与原创性挑战/补证H/03_HM_限项复审_V1.2.md",
+      "V1.2",
+      "训练、推理与测试限定"
     ]
   ]
 }
