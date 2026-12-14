@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "rev": 119,
+  "rev": 120,
   "title": "医疗图像分割",
   "tasks": [],
   "sections": [],
@@ -16,7 +16,7 @@
   "datasets": [],
   "experiment_plan": null,
   "experiment_authorized": false,
-  "updated": "2026-12-14T04:02:27-08:00",
+  "updated": "2026-12-14T04:04:40-08:00",
   "project_id": "medical-image-segmentation",
   "management_version": "V1.7",
   "candidate_inventory": {
@@ -25,11 +25,11 @@
     "catalog": "04_Code_and_Data/RawMedical/catalog.json",
     "added": "Kvasir-SEG"
   },
-  "progress_id": "P0190",
+  "progress_id": "P0192",
   "phase_status": "研究中",
-  "review": "三路已复查，L1 局部再审",
-  "risk": "候选接近最优不等于保护",
-  "next": "复查指标订正，完成逐项回应",
+  "review": "三路完成，保留未证项",
+  "risk": "真实新增修复与保护未证",
+  "next": "汇总逐项回应和本轮终审导读",
   "limits": "04 未授权。实验、数据操作、服务器及投稿均未授权。",
   "github": {
     "repository": "1725241465/Medical-Segmentation-Research",
